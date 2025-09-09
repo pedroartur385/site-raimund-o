@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raimundão Pneus</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: url('mascote.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #FFD700;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.4); /* sombra para destacar o texto */
+      padding: 30px 20px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .btn {
+      display: block;
+      width: 80%;
+      max-width: 300px;
+      padding: 15px;
+      margin: 12px auto;
+      background-color: #FFD700;
+      color: #000;
+      font-size: 1.2em;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e6c200;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>RAIMUNDÃO PNEUS</h1>
+    <a href="https://wa.me/5585996981014" class="btn" target="_blank">📞 WhatsApp Consultor Artur</a>
+    <a href="https://wa.me/5585988366002" class="btn" target="_blank">📞 WhatsApp Raimundão</a>
+    <a href="https://www.google.com/maps/place/Av.+Augusto+dos+Anjos,+2090+-+Bonsucesso,+Fortaleza" class="btn" target="_blank">📍 Localização</a>
+  </div>
+</body>
+</html>
